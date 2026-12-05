@@ -17,7 +17,7 @@ import './App.css'
 
 gsap.registerPlugin(ScrollTrigger)
 
-const image = (name) => `/images/${name}.jpg`
+const image = (name) => `${import.meta.env.BASE_URL}images/${name}.jpg`
 const collections = [
   ['Women', '01 / THE FORM', 'women-editorial', 'Adult model in a tailored dark suit'],
   ['Men', '02 / THE LAYER', 'men-editorial', 'Adult model in a clean white shirt'],
